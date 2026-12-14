@@ -25,17 +25,17 @@
     "url": "https://v.joylian.com",
     "icon": "https://icons.duckduckgo.com/ip3/v.joylian.com.ico",
     "slug": "tvbox",
-    "status": "up",
+    "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.42%",
     "uptimeYear": "99.31%",
     "time": 1511,
-    "timeDay": 501,
-    "timeWeek": 536,
-    "timeMonth": 471,
-    "timeYear": 1003,
+    "timeDay": 318,
+    "timeWeek": 486,
+    "timeMonth": 460,
+    "timeYear": 1001,
     "dailyMinutesDown": {
       "2025-12-23": 65,
       "2025-12-29": 19,
@@ -52,7 +52,8 @@
       "2026-08-27": 511,
       "2026-09-17": 273,
       "2026-10-29": 239,
-      "2026-12-03": 694
+      "2026-12-03": 694,
+      "2026-12-14": 0
     }
   },
   {
@@ -78,17 +79,17 @@
     "url": "https://pan.joylian.com",
     "icon": "https://icons.duckduckgo.com/ip3/pan.joylian.com.ico",
     "slug": "pan",
-    "status": "up",
+    "status": "down",
     "uptime": "94.03%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.42%",
     "uptimeYear": "99.67%",
-    "time": 1043,
-    "timeDay": 498,
-    "timeWeek": 518,
-    "timeMonth": 451,
-    "timeYear": 816,
+    "time": 1042,
+    "timeDay": 322,
+    "timeWeek": 471,
+    "timeMonth": 442,
+    "timeYear": 814,
     "dailyMinutesDown": {
       "2025-12-29": 18,
       "2026-02-05": 42,
@@ -96,7 +97,8 @@
       "2026-07-11": 410,
       "2026-08-28": 28,
       "2026-08-27": 509,
-      "2026-12-03": 694
+      "2026-12-03": 694,
+      "2026-12-14": 0
     }
   },
   {
